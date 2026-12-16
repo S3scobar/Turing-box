@@ -928,8 +928,9 @@ p { margin: 0; text-wrap: pretty; }
 /* ---------- Fundadores y líderes (inicio, tras la inscripción): franja corta que admite más personas ---------- */
 .founders { padding: clamp(48px, 8vh, 80px) var(--pad); background: var(--mist); text-align: center; }
 .founders__title { font-size: clamp(1.4rem, 2.6vw, 1.9rem); letter-spacing: -.02em; }
-.founders__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 36px clamp(20px, 5vw, 64px); margin: clamp(28px, 4vw, 40px) 0 0; padding: 0; list-style: none; }
-.person { width: clamp(112px, 16vw, 168px); }
+.founders__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 36px clamp(14px, 5vw, 64px); max-width: calc(3 * clamp(92px, 25vw, 168px) + 2 * clamp(14px, 5vw, 64px)); margin: clamp(28px, 4vw, 40px) auto 0; padding: 0; list-style: none; }
+.person { width: clamp(92px, 25vw, 168px); }
+@media (max-width: 480px) { .person strong { font-size: .88rem; } .person figcaption span { font-size: .8rem; } }
 .person figure { margin: 0; }
 .person__media { position: relative; isolation: isolate; aspect-ratio: 1; }
 .person__media img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: var(--line); transition: scale .5s var(--ease-out, cubic-bezier(.23, 1, .32, 1)); }
